@@ -1,0 +1,17 @@
+html, body {
+    margin: 0;
+}
+#input {
+    display: flex;
+
+    flex-direction: row;
+    gap: 1rem;
+    padding: 1rem;
+}
+#output {
+    display: flex;
+
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
